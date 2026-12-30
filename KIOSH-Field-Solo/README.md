@@ -1,8 +1,21 @@
-# KIOSH 현장 v2.1.9
+# KIOSH 현장 v2.1.10
 
 보건관리 대행 및 위험성평가용 Android 시험판 · 2026-12-30
 
-[설치 파일 받기](https://raw.githubusercontent.com/faintstar85-source/KRS-Field-Releases/main/KIOSH-Field-Solo/apk/KIOSH-Field-Solo-v2.1.9.apk)
+[설치 파일 받기](https://raw.githubusercontent.com/faintstar85-source/KRS-Field-Releases/main/KIOSH-Field-Solo/apk/KIOSH-Field-Solo-v2.1.10.apk)
+
+## 사진 1장에서 서류 마감까지
+
+1. **사업장·계획**에서 평가 기준과 일정을 정하고 평가 전 일정 공유 사실을 기록합니다. 사진을 먼저 입력하는 경우에도 실제로 공유한 시각을 사용합니다.
+2. **현장 입력**에서 비식별 시험 사진을 촬영한 후 1장 전송에 동의합니다. 분석 중 공정, 장소, 현재 조치와 확인한 빈도·강도를 적습니다. 개선이 필요하면 담당자와 예정일을 넣습니다. 이때 추가로 작성한 내용은 사진 요청에 포함되지 않습니다.
+3. 후보를 보고 포함할 항목을 고릅니다. 후보가 하나면 미리 쓴 내용이 반영됩니다. 여러 개라면 후보별로 적용합니다. 사진만으로 확인할 수 없는 조건을 확인하고 **현장 확인 근거**를 입력합니다. **요인 확인**과 **평가 확인**을 차례로 진행합니다.
+4. **서류 마감 점검**에서 보완할 영역을 누릅니다. **사업장·계획**에서 포함한 공정과 장소를 빈칸에 채우고, 참여자 명단은 실제 참여한 단계에서 불러옵니다. 참여 시각·의견, 순회점검 또는 대체 참여 방식과 사유는 직접 기록합니다.
+5. **후속 입력**에서 실제 이행과 증빙, 재평가를 기록한 뒤 변경한 카드를 다시 확인합니다. **평가 내용으로 공유문 초안 채우기**는 전송을 수행하지 않습니다. 실제로 전달한 내용·대상·방법·일시를 기록하고, 변경된 결과도 공유했는지 확인합니다.
+6. **전체 PDF 저장**과 **상세 엑셀**에는 마감 점검표가 포함됩니다. 면담, 서명, 규정, 교육, TBM은 별도 저장된 기록 수만 표시됩니다. 공유용 평가표는 별도입니다. 업무 원본이나 개인정보를 넣지 마세요.
+
+앱 자체 점검 항목에는 시간 순서·증빙 등 실무상 보완 사항도 포함됩니다. 마감 준비 완료 표시는 실제 이행 또는 법적 적합성을 보증하지 않습니다. 이전 초안에서 자동 생성된 사진 검토 문구는 현장 확인 근거로 인정하지 않습니다.
+
+[근로자 참여](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=200107) · [평가 전후 공유](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033350723) · [기록 보존](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lspttninfSeq=200111) · [사업장 위험성평가에 관한 지침](https://www.law.go.kr/LSW/flDownload.do?flSeq=171380057)
 
 ## 면담 · 규정 · 교육 · TBM
 
@@ -26,11 +39,11 @@
 
 **참고 자료**　[고용노동부 안내서 24~26쪽](https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20261200578) · [관리감독자 역할 가이드](https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20250600831) · [시행규칙 제37조의3](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033350723) · [고용노동부 고시 제2026-73호 제17~19조](https://www.law.go.kr/LSW/flDownload.do?flSeq=171380057)
 
-## 앱에서 v2.1.8 → v2.1.9 업데이트 확인
+## 앱에서 v2.1.9 → v2.1.10 업데이트 확인
 
-1. v2.1.8을 실행하고 **업데이트**를 누릅니다. 자동 알림을 7일 보류했어도 직접 확인할 수 있습니다.
+1. v2.1.9를 실행하고 **업데이트**를 누릅니다. 자동 알림을 7일 보류했어도 직접 확인할 수 있습니다.
 2. 변경점을 확인하고 **업데이트 수행**을 누릅니다. 설치 권한이 필요하면 이 앱에만 허용하고 돌아옵니다.
-3. Android에서 업데이트를 승인합니다. 앱을 다시 열고 첫 화면의 **독립형 2.1.9** 표시를 확인합니다.
+3. Android에서 업데이트를 승인합니다. 앱을 다시 열고 첫 화면의 **독립형 2.1.10** 표시를 확인합니다.
 
 ## 사진 분석 중 빠른 입력
 
@@ -66,7 +79,7 @@
 
 ## 파일 확인
 
-- 패키지명은 `kr.kiosh.field.solo`, 버전 코드는 `20109`입니다.
-- APK SHA-256은 `be6a6514b374218a5ef6ee6cd3b12c0e7082a8dba75bf53de8d1e13b83400bb6`입니다.
+- 패키지명은 `kr.kiosh.field.solo`, 버전 코드는 `20110`입니다.
+- APK SHA-256은 `fb8b186d43b7b7322a6f94a592215e18a97e3d0d46eb4b6798a6b4637f97e9a5`입니다.
 - 서명 인증서 SHA-256은 `0c40f0ae85eb7cc8f49027d85395d0f4792b3f8bc8327808ce1b195a94c11f65`입니다.
 - [서명된 버전 정보](./latest.json) · [Android 앱 업데이트 조건](https://developer.android.com/google/play/app-updates)
