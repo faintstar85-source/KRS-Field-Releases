@@ -1,8 +1,12 @@
-# KIOSH 현장 v2.1.23
+# KIOSH 현장 v2.1.24
 
 보건관리 대행 및 위험성평가용 Android 시험판 · 2026-12-31
 
-[설치 파일 받기](https://raw.githubusercontent.com/faintstar85-source/KRS-Field-Releases/main/KIOSH-Field-Solo/apk/KIOSH-Field-Solo-v2.1.23.apk)
+[설치 파일 받기](https://raw.githubusercontent.com/faintstar85-source/KRS-Field-Releases/main/KIOSH-Field-Solo/apk/KIOSH-Field-Solo-v2.1.24.apk)
+
+## v2.1.24에서 달라진 점
+
+AI 사진 분석 중 가로 화면에서 키보드를 열면 입력 가능한 높이에 맞춰 상단 AI 상태와 하단 안내 여백을 줄입니다. 개선 담당자 입력칸 전체와 46px 버튼을 유지하고 응답 도착 후 입력값·포커스를 보존합니다. 5개 스마트폰·태블릿 화면 및 Android 35 가상 기기에서 검사했습니다. 기존 평가·서명·참여·공유 기록 형식은 바뀌지 않았습니다.
 
 ## v2.1.23에서 달라진 점
 
