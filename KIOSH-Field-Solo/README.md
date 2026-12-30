@@ -1,12 +1,12 @@
-# KIOSH 현장 v2.1.12
+# KIOSH 현장 v2.1.13
 
 보건관리 대행 및 위험성평가용 Android 시험판 · 2026-12-30
 
-[설치 파일 받기](https://raw.githubusercontent.com/faintstar85-source/KRS-Field-Releases/main/KIOSH-Field-Solo/apk/KIOSH-Field-Solo-v2.1.12.apk)
+[설치 파일 받기](https://raw.githubusercontent.com/faintstar85-source/KRS-Field-Releases/main/KIOSH-Field-Solo/apk/KIOSH-Field-Solo-v2.1.13.apk)
 
-## v2.1.12에서 달라진 점
+## v2.1.13에서 달라진 점
 
-현장 입력에서 **내용 수정 · 근거 → 확인 구분 → 부적용**을 선택한 뒤 사유를 작성하고 **요인 확인 → 부적용 확인**을 누릅니다. 현장 확인 근거와 부적용 사유가 각각 유지됩니다. 발굴 후보로 되돌리면 이전 값을 다시 검토할 수 있습니다. 부적용은 평가표 번호를 유지하고 점수와 이행 내역에서 제외합니다. 공유용 평가표에는 사유를 싣지 않습니다. 이미 기록한 공유문은 보존되므로 변경 후에는 내용을 다시 확인하세요.
+**결과 공유 기록**에서 완료 증빙과 재평가 기록을 먼저 점검합니다. 앱이 만든 공유문에 포함된 재평가보다 전달 시각이 이르면 해당 일시로 이동할 수 있습니다. 별도 전달 시각은 분리해 확인합니다. 생성한 초안과 현재 평가가 다르면 기존 내용을 유지하고 대조를 안내합니다. 직접 쓴 내용이나 이전 기록은 실제 전달한 내용과 직접 대조하세요. 이 점검은 앱 내부의 기록 정합성 확인이며 법정 시한 판정이나 전달 인증이 아닙니다.
 
 ## 사진 1장에서 서류 마감까지
 
@@ -43,11 +43,11 @@
 
 **참고 자료**　[고용노동부 안내서 24~26쪽](https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20261200578) · [관리감독자 역할 가이드](https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20250600831) · [시행규칙 제37조의3](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033350723) · [고용노동부 고시 제2026-73호 제17~19조](https://www.law.go.kr/LSW/flDownload.do?flSeq=171380057)
 
-## 앱에서 v2.1.11 → v2.1.12 업데이트 확인
+## 앱에서 v2.1.12 → v2.1.13 업데이트 확인
 
-1. v2.1.11을 실행하고 **업데이트**를 누릅니다. 자동 알림을 7일 보류했어도 직접 확인할 수 있습니다.
+1. v2.1.12을 실행하고 **업데이트**를 누릅니다. 자동 알림을 7일 보류했어도 직접 확인할 수 있습니다.
 2. 변경점을 확인하고 **업데이트 수행**을 누릅니다. 설치 권한이 필요하면 이 앱에만 허용하고 돌아옵니다.
-3. Android에서 업데이트를 승인합니다. 앱을 다시 열고 첫 화면의 **독립형 2.1.12** 표시를 확인합니다.
+3. Android에서 업데이트를 승인합니다. 앱을 다시 열고 첫 화면의 **독립형 2.1.13** 표시를 확인합니다.
 
 ## 사진 분석 중 빠른 입력
 
@@ -83,7 +83,7 @@
 
 ## 파일 확인
 
-- 패키지명은 `kr.kiosh.field.solo`, 버전 코드는 `20112`입니다.
-- APK SHA-256은 `de839203c33893a56a0eed108be3e5adfca1005f3b5596eeecfb334be2c8b913`입니다.
+- 패키지명은 `kr.kiosh.field.solo`, 버전 코드는 `20113`입니다.
+- APK SHA-256은 `b6ac3bc92463d907ba0a3b364cdd2d3df293737be0b0caccb4175da53ada4d1c`입니다.
 - 서명 인증서 SHA-256은 `0c40f0ae85eb7cc8f49027d85395d0f4792b3f8bc8327808ce1b195a94c11f65`입니다.
 - [서명된 버전 정보](./latest.json) · [Android 앱 업데이트 조건](https://developer.android.com/google/play/app-updates)
