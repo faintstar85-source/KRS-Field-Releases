@@ -1,12 +1,12 @@
-# KIOSH 현장 v2.1.19
+# KIOSH 현장 v2.1.20
 
 보건관리 대행 및 위험성평가용 Android 시험판 · 2026-12-30
 
-[설치 파일 받기](https://raw.githubusercontent.com/faintstar85-source/KRS-Field-Releases/main/KIOSH-Field-Solo/apk/KIOSH-Field-Solo-v2.1.19.apk)
+[설치 파일 받기](https://raw.githubusercontent.com/faintstar85-source/KRS-Field-Releases/main/KIOSH-Field-Solo/apk/KIOSH-Field-Solo-v2.1.20.apk)
 
-## v2.1.19에서 달라진 점
+## v2.1.20에서 달라진 점
 
-수동 발굴, AI 추천 유무와 관계없이 위험성 입력값과 평가 확인 기록을 구분합니다. 평가 확인 전에는 입력한 점수·등급은 초안으로 표시하고, 실제 재평가와 종합 집계에는 반영하지 않습니다. 상세 엑셀에 입력값과 AI 추천 원본은 보존합니다. 현장 근거와 3단계 평가 확인을 마친 뒤 확인 기록으로 표시하며, 변경된 이행 기록의 재확인은 그대로 유지됩니다.
+**감소대책 PDF 공유**에서 공유용 파일은 완료 증빙과 부적용 근거 원문 대신 입력 상태를 표시합니다. 개선 전후 사진·위험성 점수·개선대책·이행 및 재평가 기록을 유지하며, **내부용 PDF 저장**으로 원문 포함 파일을 따로 저장할 수 있습니다. 공유 전 사진, 담당자와 직접 입력한 내용에 식별 정보가 있는지 확인하세요. 실제 전달 및 확인 기록은 별도입니다.
 
 ## 사진 1장에서 서류 마감까지
 
@@ -43,11 +43,11 @@
 
 **참고 자료**　[고용노동부 안내서 24~26쪽](https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20261200578) · [관리감독자 역할 가이드](https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20250600831) · [시행규칙 제37조의3](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033350723) · [고용노동부 고시 제2026-73호 제17~19조](https://www.law.go.kr/LSW/flDownload.do?flSeq=171380057)
 
-## 앱에서 v2.1.18 → v2.1.19 업데이트 확인
+## 앱에서 v2.1.19 → v2.1.20 업데이트 확인
 
-1. v2.1.18를 실행하고 **업데이트**를 누릅니다. 자동 알림을 7일 보류했어도 직접 확인할 수 있습니다.
+1. v2.1.19를 실행하고 **업데이트**를 누릅니다. 자동 알림을 7일 보류했어도 직접 확인할 수 있습니다.
 2. 변경점을 확인하고 **업데이트 수행**을 누릅니다. 설치 권한이 필요하면 이 앱에만 허용하고 돌아옵니다.
-3. Android에서 업데이트를 승인합니다. 앱을 다시 열고 첫 화면의 **독립형 2.1.18** 표시를 확인합니다.
+3. Android에서 업데이트를 승인합니다. 앱을 다시 열고 첫 화면의 **독립형 2.1.20** 표시를 확인합니다.
 
 ## 사진 분석 중 빠른 입력
 
@@ -83,7 +83,7 @@
 
 ## 파일 확인
 
-- 패키지명은 `kr.kiosh.field.solo`, 버전 코드는 `20119`입니다.
-- APK SHA-256은 `4bda35dc71ed829f55b42b042c614a60bfd9e21deabe54eb13d6d01ad5fbf2e1`입니다.
+- 패키지명은 `kr.kiosh.field.solo`, 버전 코드는 `20120`입니다.
+- APK SHA-256은 `7fc955744005c9ca873edac4e097a722944222484ae5039b60fba80cf3d2a960`입니다.
 - 서명 인증서 SHA-256은 `0c40f0ae85eb7cc8f49027d85395d0f4792b3f8bc8327808ce1b195a94c11f65`입니다.
 - [서명된 버전 정보](./latest.json) · [Android 앱 업데이트 조건](https://developer.android.com/google/play/app-updates)
