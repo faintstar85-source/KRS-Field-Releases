@@ -1,8 +1,12 @@
-# KIOSH 현장 v2.1.25
+# KIOSH 현장 v2.1.26
 
 보건관리 대행 및 위험성평가용 Android 시험판 · 2026-12-31
 
-[설치 파일 받기](https://raw.githubusercontent.com/faintstar85-source/KRS-Field-Releases/main/KIOSH-Field-Solo/apk/KIOSH-Field-Solo-v2.1.25.apk)
+[설치 파일 받기](https://raw.githubusercontent.com/faintstar85-source/KRS-Field-Releases/main/KIOSH-Field-Solo/apk/KIOSH-Field-Solo-v2.1.26.apk)
+
+## v2.1.26에서 달라진 점
+
+TBM 및 사전 일정 공유에서 작업·일정·위험요인·개선대책의 긴 원문을 잘라 넣지 않습니다. 자동 입력되지 않은 항목을 펼쳐 원본을 확인하고 필수 칸을 직접 정리한 뒤 공유 미리보기를 열 수 있습니다. 기존 수기 입력, 평가 원본과 서명은 보존되며 실제 전달이나 이행을 자동 인정하지 않습니다. 스마트폰·태블릿 세로·가로 5개 모의 화면과 긴 PDF·엑셀 원본의 보존을 확인했습니다.
 
 ## v2.1.25에서 달라진 점
 
@@ -55,11 +59,11 @@ Android 15 이상에서 실제 키보드가 올라오면 화면을 키보드 위
 
 **참고 자료**　[고용노동부 안내서 24~26쪽](https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20261200578) · [관리감독자 역할 가이드](https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20250600831) · [시행규칙 제37조의3](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1033350723) · [고용노동부 고시 제2026-73호 제17~19조](https://www.law.go.kr/LSW/flDownload.do?flSeq=171380057)
 
-## 앱에서 v2.1.24 → v2.1.25 업데이트 확인
+## 앱에서 v2.1.25 → v2.1.26 업데이트 방법
 
-1. v2.1.24를 실행하고 **업데이트**를 누릅니다. 자동 알림을 7일 보류했어도 직접 확인할 수 있습니다.
+1. v2.1.25를 실행하고 **업데이트**를 누릅니다. 자동 알림을 7일 보류했어도 직접 확인할 수 있습니다.
 2. 변경점을 확인하고 **업데이트 수행**을 누릅니다. 설치 권한이 필요하면 이 앱에만 허용하고 돌아옵니다.
-3. Android에서 업데이트를 승인합니다. 앱을 다시 열고 첫 화면의 **독립형 2.1.25** 표시를 확인합니다.
+3. Android에서 업데이트를 승인합니다. 앱을 다시 열고 첫 화면의 **독립형 2.1.26** 표시를 확인합니다.
 
 ## 사진 분석 중 빠른 입력
 
@@ -95,7 +99,7 @@ Android 15 이상에서 실제 키보드가 올라오면 화면을 키보드 위
 
 ## 파일 확인
 
-- 패키지명은 `kr.kiosh.field.solo`, 버전 코드는 `20125`입니다.
-- APK SHA-256은 `bc10168be6f36d44b9400d6bd8c55e329cfebdfb94c8cc96608eb500fb8604f4`입니다.
+- 패키지명은 `kr.kiosh.field.solo`, 버전 코드는 `20126`입니다.
+- APK SHA-256은 `3c6b87d3cde5669d77efa3ea7f59c798772832cfb6c1db816c16d54177c8a229`입니다.
 - 서명 인증서 SHA-256은 `0c40f0ae85eb7cc8f49027d85395d0f4792b3f8bc8327808ce1b195a94c11f65`입니다.
 - [서명된 버전 정보](./latest.json) · [Android 앱 업데이트 조건](https://developer.android.com/google/play/app-updates)
